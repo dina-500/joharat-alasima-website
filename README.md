@@ -24,3 +24,23 @@ A modern and responsive Umrah travel website designed to showcase travel service
 Front-End Developer
 
 GitHub: https://github.com/dina-500
+
+
+---
+
+## Screenshots
+
+### Homepage
+![Homepage](homepage.png)
+
+### Packages
+![Packages](packages.png)
+
+### Hotels
+![Hotels](hotels.png)
+
+### Services
+![Services](services.png)
+
+### Mobile View
+![Mobile](mobile.png)
